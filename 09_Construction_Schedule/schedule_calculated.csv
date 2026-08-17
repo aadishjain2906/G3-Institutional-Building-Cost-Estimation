@@ -1,0 +1,18 @@
+ID,Activity,Duration days,Predecessor,Earliest start day,Earliest finish day,Critical path
+1,Mobilization and approvals,10,—,0,10,YES
+2,Site preparation and setting out,7,1,10,17,YES
+3,Excavation and PCC,18,2,17,35,YES
+4,"Foundations, plinth and backfill",24,3,35,59,YES
+5,Ground-floor frame,28,4,59,87,YES
+6,First-floor frame,24,5,87,111,NO
+7,Second-floor frame,24,6,111,135,NO
+8,Third-floor frame and roof,28,7,135,163,NO
+9,Masonry rolling floors,45,5,87,132,YES
+10,MEP rough-ins,35,9,132,167,NO
+11,Plastering,35,9,132,167,YES
+12,Waterproofing,12,8,163,175,NO
+13,Flooring and skirting,30,11,167,197,YES
+14,Doors and windows,25,9,132,157,NO
+15,Painting,25,11,167,192,NO
+16,External works,25,3,35,60,NO
+17,"Testing, commissioning and completion",10,"10,12,13,14,15,16",197,207,YES

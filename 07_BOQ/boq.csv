@@ -1,0 +1,16 @@
+Item No.,Package,Description,Unit,Quantity,Rate INR,Amount INR,Source,Remarks
+1,Preliminaries,Site establishment and temporary services,LS,1,850000,850000,Detailed rate analysis / assumed verify,Budget allowance
+2,Earthwork,Excavation in ordinary soil incl. disposal,m3,311.03999999999996,710,220838.39999999997,Detailed rate analysis / assumed verify,Detailed rate build; assumed rates verify Mumbai
+3,Earthwork,Backfilling and compaction,m3,242.51999999999995,250,60629.999999999985,Detailed rate analysis / assumed verify,Detailed rate build; assumed
+4,PCC,PCC below isolated footings,m3,14.520000000000003,5010,72745.20000000001,Detailed rate analysis / assumed verify,Detailed rate build; assumed
+5,RCC frame,"M25 RCC in footings, columns, beams, slabs and stairs",m3,791.0520296189457,8540,6755584.332945796,Detailed rate analysis / assumed verify,Detailed rate build; mix design/placing verify
+6,Reinforcement,"Fe500D TMT incl. cutting, bending and fixing",t,82.00520466090167,68000,5576353.916941313,Detailed rate analysis / assumed verify,Assumed Mumbai delivered rate; verify; steel_proc converted kg to t
+7,Masonry,AAC/block masonry in mortar,m3,529.479918,6790,3595168.64322,Detailed rate analysis / assumed verify,Detailed rate build; assumed
+8,Plastering,Internal and external cement plaster,m2,4612.9464,325,1499207.5799999998,Detailed rate analysis / assumed verify,Detailed rate build; assumed
+9,Flooring,Vitrified/ceramic flooring,m2,2772.0,1330,3686760.0,Detailed rate analysis / assumed verify,Detailed rate build; stair voids excluded
+10,Waterproofing,"Terrace, toilets and upturns",m2,864.0,725,626400.0,Detailed rate analysis / assumed verify,Detailed rate build; assumed
+11,Doors & Windows,"Doors, windows and ventilators",LS,1,4200000,4200000,Detailed rate analysis / assumed verify,Allowance pending final schedule
+12,Painting,Internal/external walls and ceilings,m2,7384.9464,240,1772387.136,Detailed rate analysis / assumed verify,Detailed rate build; area quantity
+13,Plumbing & Sanitary,"Water supply, drainage and sanitary fixtures",LS,1,3800000,3800000,Detailed rate analysis / assumed verify,Allowance pending design
+14,Electrical,"Electrical, lighting and fire-alarm allowance",LS,1,5200000,5200000,Detailed rate analysis / assumed verify,Allowance pending design
+15,External Development,"Paving, drainage and site works",LS,1,2800000,2800000,Detailed rate analysis / assumed verify,Allowance pending site plan

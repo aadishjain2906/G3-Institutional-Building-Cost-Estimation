@@ -1,0 +1,8 @@
+Bar mark,Member,Scope,Repetitions,Estimated total kg,Status
+F1,Footings,Representative element,30,4320.0,Representative reconciliation
+C1,Columns,Representative element,30,13122.0,Representative reconciliation
+B1,Beams,Beam group,1,20559.420000000002,Representative reconciliation
+PB1,Plinth beams,Plinth level,1,4405.59,Representative reconciliation
+S1,Slabs,All slab areas,1,31184.999999999996,Representative reconciliation
+ST1,Stairs,All staircases,1,6024.6935542734645,Representative reconciliation
+TOTAL,All elements,Base steel,1,79616.70355427347,Add 3% procurement allowance separately

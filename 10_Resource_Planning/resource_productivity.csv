@@ -1,0 +1,8 @@
+Phase,Work,Unit,Quantity,Productivity,Basis,Required labour-days
+Excavation,Excavation,m3,311.03999999999996,12,excavation m3 per labour-day,25.919999999999998
+Concrete,PCC+RCC,m3,805.5720296189456,3,m3 per crew-day,268.5240098729819
+Reinforcement,Steel fixing,t,82.00520466090167,0.18,t per bar-bender crew-day,455.5844703383426
+Masonry,Block masonry,m3,529.479918,1.2,m3 per mason crew-day,441.233265
+Plaster,Plastering,m2,4612.9464,18,m2 per mason crew-day,256.27479999999997
+Flooring,Floor finishes,m2,2772.0,12,m2 per tile crew-day,231.0
+Painting,Painting,m2,7384.9464,35,m2 per painter crew-day,210.99846857142856

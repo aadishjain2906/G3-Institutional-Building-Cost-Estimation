@@ -1,0 +1,8 @@
+Component,Basis,Quantity,Unit,Assumption flag
+Flights,2 cores×4 transitions×2 flights,16,no.,
+Rise,10 risers×0.18 m,1.8,m,[ESTIMATION ASSUMPTION]
+Run,9 treads×0.30 m,2.6999999999999997,m,[ESTIMATION ASSUMPTION]
+Waist slab,flight width×sloped length×0.15 m,10.245779618945548,m3,[ESTIMATION ASSUMPTION]
+Step concrete,0.5×run×rise per flight×width,29.159999999999997,m3,[ESTIMATION ASSUMPTION]
+Landings,16×3.0×1.5×0.15,10.799999999999999,m3,[ESTIMATION ASSUMPTION]
+TOTAL,waist + steps + landings,50.20577961894554,m3,[ESTIMATION ASSUMPTION]

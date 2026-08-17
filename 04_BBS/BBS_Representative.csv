@@ -1,0 +1,7 @@
+Bar mark,Member,Representative scope,Bar description,Measurement scope,Repetitions,Estimated total kg,Note
+F1,Footing,Representative footing,16 mm bottom bars + 10 mm distribution,Per member,30,144.0,Base element estimate
+C1,Column,Representative column,20 mm longitudinal + 8 mm ties,Per member,30,437.4,Base element estimate
+B1,Beam,Representative clear-span beam,16/12 mm longitudinal + 8 mm stirrups,Per beam group,1,20559.420000000002,Base element estimate
+PB1,Plinth beam,Plinth beam group,Longitudinal + stirrups,Entire plinth level,1,4405.59,Base element estimate
+S1,Slab,Representative slab panels,10/8 mm main and distribution,All slab areas,1,31184.999999999996,Base element estimate
+ST1,Staircase,Representative stair flights,12/8 mm waist and distribution,All staircases,1,6024.6935542734645,Base element estimate

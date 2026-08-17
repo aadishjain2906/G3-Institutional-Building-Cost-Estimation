@@ -1,0 +1,6 @@
+Wall ID,Location/type,Length per floor m,Height m,Thickness m,Gross volume m3,Opening deduction m3,Net volume m3
+EW,External perimeter walls,108.0,3.6,0.23,357.696,38.502,319.194
+IW-01,Classroom/office partitions,72,3.6,0.115,119.232,0,119.232
+IW-02,Corridor walls,24,3.6,0.115,39.74400000000001,0,39.74400000000001
+IW-03,Toilet/service partitions,18.583,3.6,0.115,30.773448,0.7969500000000002,29.976498
+P,Parapet,108.0,1,0.23,24.84,0,24.84

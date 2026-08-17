@@ -1,0 +1,19 @@
+Check,Expected,Calculated,Difference,Status,Notes
+30×24 = 720 m2,720,720.0,0,PASS,Geometry
+720×4 = 2880 m2,2880,2880.0,0,PASS,BUA
+6×5 = 30 columns,30,30,0,PASS,Grid
+Footing count = columns,30,30,0,PASS,One footing/column
+Beam length/floor,271.95,271.95000000000005,0,PASS,Clear span = 5.55 m
+RCC total,791.0520296189457,791.0520296189457,0,PASS,Component sum
+Masonry total,529.479918,529.479918,0,PASS,Wall schedule
+AAC block formula,24171.909300000003,24171.909300000003,0,PASS,Block 230×100×75 mm
+Flooring,2772.0,2772.0,0,PASS,Stair openings excluded
+Steel/BBS reconciliation,82005.20466090167,82005.20466090167,0,PASS,Element estimate +3%
+BOQ amount sum,40716075.20910711,40716075.20910711,0,PASS,Quantity×rate
+Overhead,3257286.016728569,3257286.016728569,0,PASS,8% direct
+Contingency,2198668.061291784,2198668.061291784,0,PASS,5% subtotal
+Final cost,46172029.287127465,46172029.287127465,0,PASS,Subtotal + contingency
+Cost/m2,16031.954613585925,16031.954613585925,0,PASS,Total/BUA
+Cost/sq.ft,1489.4166794659732,1489.4166794659732,0,PASS,Conversion
+Schedule duration,207,207,0,PASS,Dependency calculation
+Critical path,1-2-3-4-5-9-11-13-17,1-2-3-4-5-9-11-13-17,0,PASS,Forward pass

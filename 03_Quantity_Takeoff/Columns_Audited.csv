@@ -1,0 +1,2 @@
+Type,Grid locations,Count,Width m,Depth m,Height m,Volume m3,Convention
+C1,6×5 grid intersections,30,0.45,0.45,14.4,87.48,Full storey height; clear-span beam volume excludes junction overlap

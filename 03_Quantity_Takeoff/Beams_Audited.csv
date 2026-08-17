@@ -1,0 +1,5 @@
+Beam type,Grid locations,No. beams,Spans/beam,Span m,Centreline length m,Clear length m,Width m,Depth m,Volume m3,Convention
+Longitudinal main,5 gridlines parallel to 30 m,5,5,6,150,138.75000000000003,0.3,0.45,74.92500000000001,Clear span between column faces; 4 floors
+Transverse main,6 gridlines parallel to 24 m,6,4,6,144,133.20000000000002,0.3,0.45,71.928,Clear span between column faces; 4 floors
+Plinth beams,Same structural grid,1,9,6,271.95000000000005,271.95000000000005,0.3,0.45,36.71325,Clear-span convention; one plinth level
+TOTAL,,1,,,,271.95000000000005,,,183.56625000000003,
